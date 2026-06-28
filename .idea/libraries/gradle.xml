@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="gradle">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/android/gradle.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

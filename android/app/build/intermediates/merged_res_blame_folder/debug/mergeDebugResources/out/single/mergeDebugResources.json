@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_ic_copilot.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/ic_copilot.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_bottom_sheet_copilot.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/bottom_sheet_copilot.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_dialog_risk_result.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/dialog_risk_result.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_ic_mic.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/ic_mic.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_dialog_anaemia_result.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/dialog_anaemia_result.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_activity_dashboard.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_item_visit_timeline.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/item_visit_timeline.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_item_patient.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/item_patient.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_ic_camera.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_risk_badge_high.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/risk_badge_high.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_ic_add_patient.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/ic_add_patient.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_risk_badge_low.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/risk_badge_low.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_risk_badge_medium.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/risk_badge_medium.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_ic_risk_check.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/ic_risk_check.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_fragment_visit.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/fragment_visit.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/layout_activity_patient.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/layout/activity_patient.xml"
+    },
+    {
+        "merged": "com.asha.copilot.app-debug-55:/drawable_rounded_card_background.xml.flat",
+        "source": "com.asha.copilot.app-main-57:/drawable/rounded_card_background.xml"
+    }
+]

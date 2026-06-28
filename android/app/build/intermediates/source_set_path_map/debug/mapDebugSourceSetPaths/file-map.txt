@@ -1,0 +1,58 @@
+com.asha.copilot.app-jetified-camera-core-1.4.1-0 C:\Users\alish\.gradle\caches\8.11.1\transforms\0646dc4c948e5caec8b95f406d0e8b29\transformed\jetified-camera-core-1.4.1\res
+com.asha.copilot.app-jetified-lifecycle-viewmodel-savedstate-2.8.7-1 C:\Users\alish\.gradle\caches\8.11.1\transforms\06ac8036505dbb6359f5f783fe9201fe\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\res
+com.asha.copilot.app-jetified-room-ktx-2.6.1-2 C:\Users\alish\.gradle\caches\8.11.1\transforms\0a77a414b0c2da2c8a18ddf561640bb4\transformed\jetified-room-ktx-2.6.1\res
+com.asha.copilot.app-jetified-security-crypto-1.1.0-alpha06-3 C:\Users\alish\.gradle\caches\8.11.1\transforms\0ff3356be1bf25e21af4c581aff074a5\transformed\jetified-security-crypto-1.1.0-alpha06\res
+com.asha.copilot.app-jetified-savedstate-ktx-1.2.1-4 C:\Users\alish\.gradle\caches\8.11.1\transforms\19118055846ef3d6a9fd167a1620afa6\transformed\jetified-savedstate-ktx-1.2.1\res
+com.asha.copilot.app-jetified-tracing-ktx-1.2.0-5 C:\Users\alish\.gradle\caches\8.11.1\transforms\1b5c16d1a9b508b7be63866b585735bd\transformed\jetified-tracing-ktx-1.2.0\res
+com.asha.copilot.app-jetified-emoji2-views-helper-1.3.0-6 C:\Users\alish\.gradle\caches\8.11.1\transforms\1b6fde7366100deebddd4c3ee5375748\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.asha.copilot.app-jetified-activity-ktx-1.9.3-7 C:\Users\alish\.gradle\caches\8.11.1\transforms\2b2c7ecac02fb43c4321d8e627497cad\transformed\jetified-activity-ktx-1.9.3\res
+com.asha.copilot.app-jetified-fragment-ktx-1.8.5-8 C:\Users\alish\.gradle\caches\8.11.1\transforms\325fc250df92bce77a908679e06a29f8\transformed\jetified-fragment-ktx-1.8.5\res
+com.asha.copilot.app-coordinatorlayout-1.1.0-9 C:\Users\alish\.gradle\caches\8.11.1\transforms\36c1ceead1a35093e854deffe3659249\transformed\coordinatorlayout-1.1.0\res
+com.asha.copilot.app-drawerlayout-1.1.1-10 C:\Users\alish\.gradle\caches\8.11.1\transforms\3b404c39362b61361faab51c2a65455b\transformed\drawerlayout-1.1.1\res
+com.asha.copilot.app-jetified-savedstate-1.2.1-11 C:\Users\alish\.gradle\caches\8.11.1\transforms\3d9309e207c6263954ac084531bc3789\transformed\jetified-savedstate-1.2.1\res
+com.asha.copilot.app-jetified-camera-camera2-1.4.1-12 C:\Users\alish\.gradle\caches\8.11.1\transforms\4720532ef7d9c999b2ea359d39a1799a\transformed\jetified-camera-camera2-1.4.1\res
+com.asha.copilot.app-sqlite-framework-2.4.0-13 C:\Users\alish\.gradle\caches\8.11.1\transforms\4ae7e975a55cfbf0a7188d316d8e44c9\transformed\sqlite-framework-2.4.0\res
+com.asha.copilot.app-jetified-customview-poolingcontainer-1.0.0-14 C:\Users\alish\.gradle\caches\8.11.1\transforms\4ce6308681109b0ce93ab0c839222118\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.asha.copilot.app-lifecycle-livedata-core-2.8.7-15 C:\Users\alish\.gradle\caches\8.11.1\transforms\4faf252e904cc29c175f172c2cc2cd03\transformed\lifecycle-livedata-core-2.8.7\res
+com.asha.copilot.app-sqlite-2.4.0-16 C:\Users\alish\.gradle\caches\8.11.1\transforms\502786f08dc7385c7aac1f3e44cd51e4\transformed\sqlite-2.4.0\res
+com.asha.copilot.app-jetified-tracing-1.2.0-17 C:\Users\alish\.gradle\caches\8.11.1\transforms\5110b3899e8e4d5a84975d31fcbec004\transformed\jetified-tracing-1.2.0\res
+com.asha.copilot.app-work-runtime-ktx-2.10.0-18 C:\Users\alish\.gradle\caches\8.11.1\transforms\602d0fc584ebe5dd6dac00f958b70321\transformed\work-runtime-ktx-2.10.0\res
+com.asha.copilot.app-jetified-core-ktx-1.15.0-19 C:\Users\alish\.gradle\caches\8.11.1\transforms\702b9555cb27ebb652a32cabc7e975ca\transformed\jetified-core-ktx-1.15.0\res
+com.asha.copilot.app-jetified-startup-runtime-1.1.1-20 C:\Users\alish\.gradle\caches\8.11.1\transforms\71f3bc6d0863d5bb688d1464db18ebd4\transformed\jetified-startup-runtime-1.1.1\res
+com.asha.copilot.app-jetified-viewpager2-1.1.0-beta02-21 C:\Users\alish\.gradle\caches\8.11.1\transforms\76918d38d72477d8af7acfebc1a784dc\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.asha.copilot.app-core-runtime-2.2.0-22 C:\Users\alish\.gradle\caches\8.11.1\transforms\7e18a0fede804fd94ea9057353c1648a\transformed\core-runtime-2.2.0\res
+com.asha.copilot.app-constraintlayout-2.2.0-23 C:\Users\alish\.gradle\caches\8.11.1\transforms\7f1c2a8b08110e0a6901205f03b5bc20\transformed\constraintlayout-2.2.0\res
+com.asha.copilot.app-jetified-profileinstaller-1.4.0-24 C:\Users\alish\.gradle\caches\8.11.1\transforms\8229cfaba414850449fd8c2a28b4f5ae\transformed\jetified-profileinstaller-1.4.0\res
+com.asha.copilot.app-jetified-lifecycle-livedata-ktx-2.8.7-25 C:\Users\alish\.gradle\caches\8.11.1\transforms\8ac3522c785996b9d04f8b0e63e6421d\transformed\jetified-lifecycle-livedata-ktx-2.8.7\res
+com.asha.copilot.app-jetified-lifecycle-process-2.8.7-26 C:\Users\alish\.gradle\caches\8.11.1\transforms\8c8243a4d975e6f9c289ae1b22142c02\transformed\jetified-lifecycle-process-2.8.7\res
+com.asha.copilot.app-jetified-appcompat-resources-1.7.0-27 C:\Users\alish\.gradle\caches\8.11.1\transforms\8e1091c35b1d7bdd4b8a6520fd99621f\transformed\jetified-appcompat-resources-1.7.0\res
+com.asha.copilot.app-jetified-camera-lifecycle-1.4.1-28 C:\Users\alish\.gradle\caches\8.11.1\transforms\942356c5b4ce9145de945f1478d3edaf\transformed\jetified-camera-lifecycle-1.4.1\res
+com.asha.copilot.app-recyclerview-1.3.2-29 C:\Users\alish\.gradle\caches\8.11.1\transforms\9bec368bc1479852ffa6f9b5e6a3add6\transformed\recyclerview-1.3.2\res
+com.asha.copilot.app-transition-1.5.0-30 C:\Users\alish\.gradle\caches\8.11.1\transforms\a0298fefee41814dc73a83b624eb7f29\transformed\transition-1.5.0\res
+com.asha.copilot.app-jetified-lifecycle-runtime-ktx-release-31 C:\Users\alish\.gradle\caches\8.11.1\transforms\bd364fbdbd28ef91a7a16d68afe80103\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.asha.copilot.app-jetified-activity-1.9.3-32 C:\Users\alish\.gradle\caches\8.11.1\transforms\c42f70636f18ac70e20ea46687dfb645\transformed\jetified-activity-1.9.3\res
+com.asha.copilot.app-cardview-1.0.0-33 C:\Users\alish\.gradle\caches\8.11.1\transforms\c58406bb73ffa31a1bca888db33b2e48\transformed\cardview-1.0.0\res
+com.asha.copilot.app-lifecycle-livedata-2.8.7-34 C:\Users\alish\.gradle\caches\8.11.1\transforms\d1ed5d87344c70e287ab952244d6aca4\transformed\lifecycle-livedata-2.8.7\res
+com.asha.copilot.app-work-runtime-2.10.0-35 C:\Users\alish\.gradle\caches\8.11.1\transforms\d918922813858316456faf77a06fbbb0\transformed\work-runtime-2.10.0\res
+com.asha.copilot.app-jetified-lifecycle-service-2.8.7-36 C:\Users\alish\.gradle\caches\8.11.1\transforms\e0317e935589b63721541c0305b13724\transformed\jetified-lifecycle-service-2.8.7\res
+com.asha.copilot.app-fragment-1.8.5-37 C:\Users\alish\.gradle\caches\8.11.1\transforms\e76e7bad2e0bc4fdfaf2ae2190f492e4\transformed\fragment-1.8.5\res
+com.asha.copilot.app-appcompat-1.7.0-38 C:\Users\alish\.gradle\caches\8.11.1\transforms\e7baa9a29a5ceae2d4f92e34989cebf7\transformed\appcompat-1.7.0\res
+com.asha.copilot.app-room-runtime-2.6.1-39 C:\Users\alish\.gradle\caches\8.11.1\transforms\ea749433bd4a99b71bb31dabd4381ea2\transformed\room-runtime-2.6.1\res
+com.asha.copilot.app-material-1.12.0-40 C:\Users\alish\.gradle\caches\8.11.1\transforms\ebeb423256c13920024920b98d58ab3f\transformed\material-1.12.0\res
+com.asha.copilot.app-jetified-lifecycle-livedata-core-ktx-2.8.7-41 C:\Users\alish\.gradle\caches\8.11.1\transforms\ec8304bc44280ca9018390cd44282ff9\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\res
+com.asha.copilot.app-swiperefreshlayout-1.1.0-42 C:\Users\alish\.gradle\caches\8.11.1\transforms\ed7ad44702ba4a2bba72b92a27022cef\transformed\swiperefreshlayout-1.1.0\res
+com.asha.copilot.app-jetified-camera-video-1.4.1-43 C:\Users\alish\.gradle\caches\8.11.1\transforms\f0ec643ecbaa07de298da44cb2f0df1c\transformed\jetified-camera-video-1.4.1\res
+com.asha.copilot.app-jetified-camera-view-1.4.1-44 C:\Users\alish\.gradle\caches\8.11.1\transforms\f2abf0e6ad88dc1c6f40e69e08ade9d8\transformed\jetified-camera-view-1.4.1\res
+com.asha.copilot.app-jetified-lifecycle-viewmodel-ktx-2.8.7-45 C:\Users\alish\.gradle\caches\8.11.1\transforms\f3a7781ccc590eeb76b67f5ad476a584\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\res
+com.asha.copilot.app-core-1.15.0-46 C:\Users\alish\.gradle\caches\8.11.1\transforms\f3f435f3c931bdef455a6b9bdb31dd59\transformed\core-1.15.0\res
+com.asha.copilot.app-jetified-emoji2-1.3.0-47 C:\Users\alish\.gradle\caches\8.11.1\transforms\f647ee306ad19bab7836d426b820e4be\transformed\jetified-emoji2-1.3.0\res
+com.asha.copilot.app-jetified-lifecycle-viewmodel-release-48 C:\Users\alish\.gradle\caches\8.11.1\transforms\f7f138b7f44c6a8a837256139d61411e\transformed\jetified-lifecycle-viewmodel-release\res
+com.asha.copilot.app-jetified-lifecycle-runtime-release-49 C:\Users\alish\.gradle\caches\8.11.1\transforms\f8951248225f54fc33a43550963dddca\transformed\jetified-lifecycle-runtime-release\res
+com.asha.copilot.app-jetified-annotation-experimental-1.4.1-50 C:\Users\alish\.gradle\caches\8.11.1\transforms\ff4ab029651afc07bc1d6fe490afa0ee\transformed\jetified-annotation-experimental-1.4.1\res
+com.asha.copilot.app-pngs-51 C:\Users\alish\OneDrive\Desktop\for samsung Z-fold\android\app\build\generated\res\pngs\debug
+com.asha.copilot.app-resValues-52 C:\Users\alish\OneDrive\Desktop\for samsung Z-fold\android\app\build\generated\res\resValues\debug
+com.asha.copilot.app-packageDebugResources-53 C:\Users\alish\OneDrive\Desktop\for samsung Z-fold\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.asha.copilot.app-packageDebugResources-54 C:\Users\alish\OneDrive\Desktop\for samsung Z-fold\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.asha.copilot.app-debug-55 C:\Users\alish\OneDrive\Desktop\for samsung Z-fold\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.asha.copilot.app-debug-56 C:\Users\alish\OneDrive\Desktop\for samsung Z-fold\android\app\src\debug\res
+com.asha.copilot.app-main-57 C:\Users\alish\OneDrive\Desktop\for samsung Z-fold\android\app\src\main\res
