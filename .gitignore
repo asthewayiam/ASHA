@@ -1,0 +1,4 @@
+corpus/output/nrhm_index.faiss
+models/
+android/app/build/
+*.zip
