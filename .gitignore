@@ -2,3 +2,8 @@ corpus/output/nrhm_index.faiss
 models/
 android/app/build/
 *.zip
+android/gradle-8.11.1/
+android/gradle.zip
+android/jdk.zip
+android/gradle_dist/
+android/jdk/
